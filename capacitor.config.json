@@ -1,1 +1,6 @@
-
+{
+  "appId": "com.dnevnikpozora.app",
+  "appName": "Дневник позора",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
